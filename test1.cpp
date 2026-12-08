@@ -1,4 +1,5 @@
 #include <iostream>
+#include <cmath>
 #include "CallOption.h"
 #include "PutOption.h"
 #include "EuropeanDigitalCallOption.h"
@@ -118,4 +119,3 @@ int main() {
         std::cout << std::endl << "*********************************************************" << std::endl;
     }
 }
-
