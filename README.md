@@ -9,3 +9,8 @@ Chaque fichier ci-dessous contient son propre `main` : compilez et lancez-les s�
 - `test3.cpp` : valorisation CRR de calls et puts européens et américains.
 
 Ces programmes affichent des résultats à contrôler ; ils ne contiennent pas d'assertions automatiques. Le code de test doit être compilé avec les fichiers `.cpp` des parties qu'il utilise.
+
+Pour lancer les tests, il faut écrire dans le terminal : 
+- pour le test 1 : ./run.sh test1
+- pour le test 2 : ./run.sh test2
+- pour le test 3 : ./run.sh test3
