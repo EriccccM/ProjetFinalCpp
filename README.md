@@ -8,9 +8,18 @@ Chaque fichier ci-dessous contient son propre `main` : compilez et lancez-les s�
 - `test2.cpp` : valorisation Monte Carlo d'options européennes et asiatiques ; le programme ajoute des trajectoires jusqu'à ce que l'intervalle de confiance soit suffisamment étroit.
 - `test3.cpp` : valorisation CRR de calls et puts européens et américains.
 
-Ces programmes affichent des résultats à contrôler ; ils ne contiennent pas d'assertions automatiques. Le code de test doit être compilé avec les fichiers `.cpp` des parties qu'il utilise.
+Le projet a été testé dans l'environnement GitHub Codespaces.
 
-Pour lancer les tests, il faut écrire dans le terminal : 
-- pour le test 1 : ./run.sh test1
-- pour le test 2 : ./run.sh test2
-- pour le test 3 : ./run.sh test3
+Pour exécuter les programmes de test :
+
+1. Ouvrir le dépôt GitHub.
+2. Cliquer sur **Code → Codespaces → Create codespace on main**.
+3. Attendre l'initialisation de l'environnement.
+4. Exécuter les commandes suivantes dans le terminal, à la racine du projet :
+
+- Test 1 : `./run.sh test1`
+- Test 2 : `./run.sh test2`
+- Test 3 : `./run.sh test3`
+
+Le script `run.sh` permet de compiler et d'exécuter automatiquement
+chaque programme de test.
